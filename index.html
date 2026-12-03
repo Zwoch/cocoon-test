@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Software Pioniere – Übersicht</title>
+  <style>
+    :root {
+      --primary: #1b3a6b;
+      --accent: #2563eb;
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #e4e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header.hero h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 0.75rem;
+    }
+
+    header.hero p {
+      font-size: 1.15rem;
+      max-width: 720px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.25rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover,
+    .card:focus-within {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card {
+        transition: box-shadow 0.2s ease;
+      }
+
+      .card:hover,
+      .card:focus-within {
+        transform: none;
+      }
+    }
+
+    .card h3 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
+    ul.values {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    ul.values li {
+      position: relative;
+      padding-left: 1.75rem;
+      margin-bottom: 0.6rem;
+      color: var(--muted);
+    }
+
+    ul.values li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    footer {
+      background: var(--primary);
+      color: rgba(255, 255, 255, 0.85);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Software Pioniere</h1>
+    <p>Wir gestalten die digitale Zukunft – mit innovativer Software, klarer Strategie und echtem Teamgeist.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="was-wir-machen">
+      <h2 id="was-wir-machen">Was wir machen</h2>
+      <p>
+        Die Software Pioniere entwickeln maßgeschneiderte Softwarelösungen für Unternehmen,
+        Organisationen und Start-ups. Von der ersten Idee über Konzeption und Design bis hin zur
+        Entwicklung, dem Betrieb und der kontinuierlichen Weiterentwicklung begleiten wir unsere
+        Kunden über den gesamten Lebenszyklus eines digitalen Produkts.
+      </p>
+      <p>
+        Unser Anspruch ist es, technologische Möglichkeiten in messbaren Mehrwert zu verwandeln:
+        Prozesse zu automatisieren, Daten nutzbar zu machen und Produkte zu schaffen, die Menschen
+        gerne verwenden. Dabei setzen wir auf moderne Architekturen, agile Arbeitsweisen und
+        eine enge Zusammenarbeit mit unseren Auftraggebern.
+      </p>
+    </section>
+
+    <section aria-labelledby="unsere-bereiche">
+      <h2 id="unsere-bereiche">Unsere Bereiche</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Web- &amp; App-Entwicklung</h3>
+          <p>Entwicklung moderner Webanwendungen, mobilen Apps und progressiver Web-Apps mit aktuellen Frameworks und sauberer Architektur.</p>
+        </div>
+        <div class="card">
+          <h3>Software-Engineering</h3>
+          <p>Individuelle Business-Software, Schnittstellen, Microservices und die Modernisierung bestehender Systeme.</p>
+        </div>
+        <div class="card">
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Cloud-Infrastrukturen, Containerisierung, CI/CD-Pipelines und automatisierte Bereitstellung für skalierbare Systeme.</p>
+        </div>
+        <div class="card">
+          <h3>Daten &amp; KI</h3>
+          <p>Datenanalyse, Datenbanken, Business Intelligence sowie der praktische Einsatz von Machine Learning und KI.</p>
+        </div>
+        <div class="card">
+          <h3>UX &amp; UI Design</h3>
+          <p>Nutzerzentriertes Design, Prototyping und barrierefreie Oberflächen, die intuitiv und ansprechend sind.</p>
+        </div>
+        <div class="card">
+          <h3>IT-Beratung &amp; Strategie</h3>
+          <p>Technische Beratung, Architektur-Reviews, Machbarkeitsstudien und Begleitung der digitalen Transformation.</p>
+        </div>
+        <div class="card">
+          <h3>Qualitätssicherung</h3>
+          <p>Automatisierte Tests, Code-Reviews und Qualitätsstandards, damit Software zuverlässig und wartbar bleibt.</p>
+        </div>
+        <div class="card">
+          <h3>Projektmanagement</h3>
+          <p>Agile Planung, transparente Kommunikation und verlässliche Lieferung von der Anforderung bis zum Release.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="wie-wir-arbeiten">
+      <h2 id="wie-wir-arbeiten">Wie wir arbeiten</h2>
+      <ul class="values">
+        <li>Kundenorientiert – wir denken vom Nutzer und vom Geschäftswert her.</li>
+        <li>Agil und transparent – kurze Iterationen und offene Kommunikation.</li>
+        <li>Qualität vor Schnelligkeit – sauberer Code und nachhaltige Lösungen.</li>
+        <li>Neugierig und lernbereit – wir bleiben am Puls der Technologie.</li>
+        <li>Teamgeist – gemeinsam erreichen wir mehr als allein.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Software Pioniere – Gemeinsam digitale Zukunft gestalten.</p>
+  </footer>
+</body>
+</html>
