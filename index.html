@@ -4,6 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Software Pioniere – Übersicht</title>
+  <script>
+    (function () {
+      var theme;
+      try {
+        var stored = localStorage.getItem('theme');
+        if (stored === 'light' || stored === 'dark') {
+          theme = stored;
+        }
+      } catch (e) {}
+      if (!theme) {
+        try {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        } catch (e) {
+          theme = 'light';
+        }
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
   <style>
     :root {
       --primary: #1b3a6b;
@@ -13,6 +32,18 @@
       --text: #1f2933;
       --muted: #52606d;
       --border: #e4e7eb;
+      color-scheme: light;
+    }
+
+    :root[data-theme="dark"] {
+      --primary: #0b1b33;
+      --accent: #60a5fa;
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --border: #334155;
+      color-scheme: dark;
     }
 
     * {
@@ -26,13 +57,90 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     header.hero {
+      position: relative;
       background: linear-gradient(135deg, var(--primary), var(--accent));
       color: #fff;
       padding: 4rem 1.5rem;
       text-align: center;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    :root[data-theme="dark"] header.hero {
+      background: linear-gradient(135deg, #0b1b33, #1e3a8a);
+    }
+
+    .theme-toggle {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 64px;
+      height: 44px;
+      padding: 0 8px;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .theme-toggle:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 2px;
+      box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.35);
+    }
+
+    .theme-toggle__icon {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      width: 50%;
+      font-size: 0.95rem;
+      line-height: 1;
+    }
+
+    .theme-toggle__icon--sun {
+      color: #1b3a6b;
+    }
+
+    .theme-toggle__icon--moon {
+      color: #fff;
+    }
+
+    :root[data-theme="dark"] .theme-toggle__icon--sun {
+      color: #fff;
+    }
+
+    :root[data-theme="dark"] .theme-toggle__icon--moon {
+      color: #1b3a6b;
+    }
+
+    .theme-toggle__knob {
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease;
+    }
+
+    :root[data-theme="dark"] .theme-toggle__knob {
+      transform: translateX(22px);
     }
 
     header.hero h1 {
@@ -64,6 +172,11 @@
       border-bottom: 3px solid var(--accent);
       display: inline-block;
       padding-bottom: 0.25rem;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    :root[data-theme="dark"] h2 {
+      color: var(--accent);
     }
 
     p {
@@ -84,7 +197,12 @@
       border-radius: 12px;
       padding: 1.5rem;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
     }
 
     .card:hover,
@@ -101,6 +219,15 @@
       .card:hover,
       .card:focus-within {
         transform: none;
+      }
+
+      body,
+      h2,
+      header.hero,
+      footer,
+      .theme-toggle,
+      .theme-toggle__knob {
+        transition: none;
       }
     }
 
@@ -141,11 +268,17 @@
       text-align: center;
       padding: 2rem 1.5rem;
       font-size: 0.9rem;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
   </style>
 </head>
 <body>
   <header class="hero">
+    <button type="button" class="theme-toggle" aria-label="Dunkles Design umschalten" aria-pressed="false">
+      <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀︎</span>
+      <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
+      <span class="theme-toggle__knob" aria-hidden="true"></span>
+    </button>
     <h1>Software Pioniere</h1>
     <p>Wir gestalten die digitale Zukunft – mit innovativer Software, klarer Strategie und echtem Teamgeist.</p>
   </header>
@@ -220,5 +353,34 @@
   <footer>
     <p>&copy; 2026 Software Pioniere – Gemeinsam digitale Zukunft gestalten.</p>
   </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var button = document.querySelector('.theme-toggle');
+      if (!button) return;
+
+      function currentTheme() {
+        return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      }
+
+      function updateButton(theme) {
+        var isDark = theme === 'dark';
+        button.setAttribute('aria-pressed', String(isDark));
+        button.setAttribute('aria-label', isDark ? 'Helles Design umschalten' : 'Dunkles Design umschalten');
+      }
+
+      updateButton(currentTheme());
+
+      button.addEventListener('click', function () {
+        var next = currentTheme() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('theme', next);
+        } catch (e) {}
+        updateButton(next);
+      });
+    })();
+  </script>
 </body>
 </html>
