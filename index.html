@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Software Pioniere – Übersicht</title>
+  <meta name="description" content="Zusammenfassung zu ORGArena GmbH und der ORGA App – cloudbasierte Steuerungssoftware für Großveranstaltungen mit Bundesliga-Fokus. Inklusive Ansatzpunkten für die Unterstützung durch die Software Pioniere.">
+  <title>ORGArena GmbH – Übersicht</title>
   <style>
     :root {
       --primary: #1b3a6b;
@@ -28,11 +29,23 @@
       line-height: 1.6;
     }
 
+    a {
+      color: var(--accent);
+    }
+
     header.hero {
       background: linear-gradient(135deg, var(--primary), var(--accent));
       color: #fff;
       padding: 4rem 1.5rem;
       text-align: center;
+    }
+
+    header.hero .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 0.75rem;
     }
 
     header.hero h1 {
@@ -42,7 +55,7 @@
 
     header.hero p {
       font-size: 1.15rem;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
       opacity: 0.95;
     }
@@ -54,7 +67,7 @@
     }
 
     section {
-      margin-bottom: 3rem;
+      margin-bottom: 3.5rem;
     }
 
     h2 {
@@ -69,6 +82,38 @@
     p {
       margin-bottom: 1rem;
       color: var(--muted);
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .facts div {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .facts dt {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .facts dd {
+      margin: 0;
+      font-weight: 600;
+      color: var(--primary);
     }
 
     .grid {
@@ -115,24 +160,74 @@
       font-size: 0.95rem;
     }
 
-    ul.values {
-      list-style: none;
-      margin-top: 1rem;
+    .quote {
+      background: var(--surface);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 1.25rem 1.5rem;
+      margin-top: 1.5rem;
+      font-style: italic;
+      color: var(--text);
     }
 
-    ul.values li {
-      position: relative;
-      padding-left: 1.75rem;
-      margin-bottom: 0.6rem;
+    .quote-source {
+      margin-top: 0.75rem;
+      margin-bottom: 0;
+      font-size: 0.9rem;
       color: var(--muted);
     }
 
-    ul.values li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: var(--accent);
-      font-weight: bold;
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .panel h3 {
+      color: var(--primary);
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .panel p:last-child,
+    .panel address:last-child {
+      margin-bottom: 0;
+    }
+
+    address {
+      font-style: normal;
+      color: var(--muted);
+    }
+
+    .contact-list {
+      list-style: none;
+    }
+
+    .contact-list li {
+      margin-bottom: 0.4rem;
+      color: var(--muted);
+    }
+
+    .contact-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .note {
+      background: #eef2f7;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
     }
 
     footer {
@@ -142,83 +237,230 @@
       padding: 2rem 1.5rem;
       font-size: 0.9rem;
     }
+
+    footer p {
+      color: inherit;
+      margin-bottom: 0.35rem;
+    }
   </style>
 </head>
 <body>
   <header class="hero">
-    <h1>Software Pioniere</h1>
-    <p>Wir gestalten die digitale Zukunft – mit innovativer Software, klarer Strategie und echtem Teamgeist.</p>
+    <p class="eyebrow">Unternehmensübersicht</p>
+    <h1>ORGArena GmbH</h1>
+    <p>Die cloudbasierte Steuerungssoftware für die Planung und Durchführung von Großveranstaltungen – mit klarem Fokus auf den Bundesliga-Spieltag.</p>
   </header>
 
   <main>
-    <section aria-labelledby="was-wir-machen">
-      <h2 id="was-wir-machen">Was wir machen</h2>
+    <section aria-labelledby="unternehmen">
+      <h2 id="unternehmen">Was macht ORGArena?</h2>
       <p>
-        Die Software Pioniere entwickeln maßgeschneiderte Softwarelösungen für Unternehmen,
-        Organisationen und Start-ups. Von der ersten Idee über Konzeption und Design bis hin zur
-        Entwicklung, dem Betrieb und der kontinuierlichen Weiterentwicklung begleiten wir unsere
-        Kunden über den gesamten Lebenszyklus eines digitalen Produkts.
+        Die <strong>ORGArena GmbH</strong> mit Sitz in Büren entwickelt die <strong>ORGA App</strong>,
+        eine cloudbasierte Steuerungssoftware für die Eventplanung und die Durchführung von
+        Großveranstaltungen. Im Mittelpunkt steht die sichere und reibungslose Organisation
+        komplexer Veranstaltungstage – insbesondere von Fußballspieltagen in der Bundesliga.
       </p>
       <p>
-        Unser Anspruch ist es, technologische Möglichkeiten in messbaren Mehrwert zu verwandeln:
-        Prozesse zu automatisieren, Daten nutzbar zu machen und Produkte zu schaffen, die Menschen
-        gerne verwenden. Dabei setzen wir auf moderne Architekturen, agile Arbeitsweisen und
-        eine enge Zusammenarbeit mit unseren Auftraggebern.
+        Die Lösung ist aus der Praxis entstanden: Sie wurde von Fußball-Bundesligisten ins Leben
+        gerufen und dort über zwei Jahre erprobt. Heute steht die ORGA App allen Veranstaltern zur
+        Verfügung. Sie bildet Organisationsstrukturen, Rollen und Verantwortlichkeiten ab, führt
+        Checklisten, Aufgaben und Dienstpläne zusammen und sorgt über Erinnerungen, Eskalationen
+        und Push-Benachrichtigungen für einen proaktiven Informationsfluss.
       </p>
+      <p>
+        Ein besonderer Schwerpunkt liegt auf Sicherheit, Nachvollziehbarkeit und Dokumentation:
+        Revisionssichere Prüfberichte, Trouble Tickets und ein integriertes Incident-Management
+        unterstützen die Verantwortlichen dabei, den Überblick zu behalten und auf Fehler oder
+        Störungen schnell zu reagieren.
+      </p>
+
+      <dl class="facts">
+        <div>
+          <dt>Unternehmen</dt>
+          <dd>ORGArena GmbH</dd>
+        </div>
+        <div>
+          <dt>Produkt</dt>
+          <dd>ORGA App</dd>
+        </div>
+        <div>
+          <dt>Zielgruppe</dt>
+          <dd>Veranstalter von Großevents</dd>
+        </div>
+        <div>
+          <dt>Fokus</dt>
+          <dd>Bundesliga-Spieltage</dd>
+        </div>
+        <div>
+          <dt>Sitz</dt>
+          <dd>Büren, Deutschland</dd>
+        </div>
+      </dl>
     </section>
 
-    <section aria-labelledby="unsere-bereiche">
-      <h2 id="unsere-bereiche">Unsere Bereiche</h2>
+    <section aria-labelledby="funktionen">
+      <h2 id="funktionen">Die ORGA App im Überblick</h2>
+      <p>
+        Die ORGA App bündelt die wesentlichen organisatorischen Aufgaben eines Veranstaltungstags
+        in einer Plattform – für mobile Endgeräte und Desktop-Clients.
+      </p>
+
       <div class="grid">
         <div class="card">
-          <h3>Web- &amp; App-Entwicklung</h3>
-          <p>Entwicklung moderner Webanwendungen, mobilen Apps und progressiver Web-Apps mit aktuellen Frameworks und sauberer Architektur.</p>
+          <h3>Cloudbasierte Plattform</h3>
+          <p>Mandantenfähige Cloud-Lösung für Veranstalter mit Zugriff über mobile Apps und Desktop-Client.</p>
         </div>
         <div class="card">
-          <h3>Software-Engineering</h3>
-          <p>Individuelle Business-Software, Schnittstellen, Microservices und die Modernisierung bestehender Systeme.</p>
+          <h3>Organisationsstruktur &amp; Rollen</h3>
+          <p>Abbildung von Funktionsbereichen, Abteilungen und Rollen mit individuellen Checklisten und Aufgaben.</p>
         </div>
         <div class="card">
-          <h3>Cloud &amp; DevOps</h3>
-          <p>Cloud-Infrastrukturen, Containerisierung, CI/CD-Pipelines und automatisierte Bereitstellung für skalierbare Systeme.</p>
+          <h3>Checklisten &amp; Aufgaben</h3>
+          <p>Aufgaben mit Deadlines, Erinnerungs- und Eskalationsfunktionen – damit nichts vergessen wird.</p>
         </div>
         <div class="card">
-          <h3>Daten &amp; KI</h3>
-          <p>Datenanalyse, Datenbanken, Business Intelligence sowie der praktische Einsatz von Machine Learning und KI.</p>
+          <h3>Dienstplan &amp; Rechte</h3>
+          <p>Dienstplanung mit intelligentem Rechte- und Zugriffsmanagement inklusive Anruffunktion.</p>
         </div>
         <div class="card">
-          <h3>UX &amp; UI Design</h3>
-          <p>Nutzerzentriertes Design, Prototyping und barrierefreie Oberflächen, die intuitiv und ansprechend sind.</p>
+          <h3>Dokumentenverwaltung</h3>
+          <p>Allgemeine und spieltagsbezogene Dokumente, einfach zu bedienen und zentral verfügbar.</p>
         </div>
         <div class="card">
-          <h3>IT-Beratung &amp; Strategie</h3>
-          <p>Technische Beratung, Architektur-Reviews, Machbarkeitsstudien und Begleitung der digitalen Transformation.</p>
+          <h3>Revisionssicherer Prüfbericht</h3>
+          <p>Nachvollziehbare Dokumentation des Veranstaltungsablaufs für mehr Sicherheit und Beweisbarkeit.</p>
         </div>
         <div class="card">
-          <h3>Qualitätssicherung</h3>
-          <p>Automatisierte Tests, Code-Reviews und Qualitätsstandards, damit Software zuverlässig und wartbar bleibt.</p>
+          <h3>Trouble Tickets &amp; Incidents</h3>
+          <p>Incident-Management mit Trouble Tickets und automatischen Benachrichtigungen im Fehlerfall.</p>
         </div>
         <div class="card">
-          <h3>Projektmanagement</h3>
-          <p>Agile Planung, transparente Kommunikation und verlässliche Lieferung von der Anforderung bis zum Release.</p>
+          <h3>Veranstaltungsphasen</h3>
+          <p>Abbildung der verschiedenen Phasen eines Veranstaltungstags mit klaren Zuständigkeiten.</p>
+        </div>
+        <div class="card">
+          <h3>Individuelle Module</h3>
+          <p>Gastrochecks, Tourguide und Displaysteuerung – erweiterbar je nach Anforderungen des Veranstalters.</p>
+        </div>
+        <div class="card">
+          <h3>Mobile &amp; Desktop</h3>
+          <p>iOS-, Android- und Desktop-Clients für unterschiedliche Einsatzszenarien im Veranstaltungsbetrieb.</p>
         </div>
       </div>
     </section>
 
-    <section aria-labelledby="wie-wir-arbeiten">
-      <h2 id="wie-wir-arbeiten">Wie wir arbeiten</h2>
-      <ul class="values">
-        <li>Kundenorientiert – wir denken vom Nutzer und vom Geschäftswert her.</li>
-        <li>Agil und transparent – kurze Iterationen und offene Kommunikation.</li>
-        <li>Qualität vor Schnelligkeit – sauberer Code und nachhaltige Lösungen.</li>
-        <li>Neugierig und lernbereit – wir bleiben am Puls der Technologie.</li>
-        <li>Teamgeist – gemeinsam erreichen wir mehr als allein.</li>
-      </ul>
+    <section aria-labelledby="referenzen">
+      <h2 id="referenzen">Bundesliga-Fokus &amp; Referenzen</h2>
+      <p>
+        Die ORGA App ist eng mit dem Profifußball verbunden. Auf <strong>DFL FOCUS:TOMORROW</strong>
+        wurde ein Artikel veröffentlicht, der die Nutzung beim Bundesligisten
+        <strong>Bayer 04 Leverkusen</strong> beschreibt. Die Lösung wird dort zur internen
+        Kommunikation und zur sicheren Durchführung der Spieltage eingesetzt.
+      </p>
+
+      <blockquote class="quote">
+        „Die ORGA App hat die Bayer 04 interne Kommunikation am Spieltag sehr vereinfacht und
+        trägt dazu bei, die Spieltage sicher durchzuführen“
+        <p class="quote-source">Stephan Rehm | Bayer 04 Leverkusen Fußball GmbH</p>
+      </blockquote>
+    </section>
+
+    <section aria-labelledby="unterstuetzung">
+      <h2 id="unterstuetzung">So könnten die Software Pioniere unterstützen</h2>
+      <p>
+        Die Software Pioniere begleiten Unternehmen bei der Entwicklung, Modernisierung und
+        Skalierung individueller Software. Für ORGArena ergeben sich daraus mehrere Ansatzpunkte –
+        als Ergänzung zum bestehenden Team oder für klar abgegrenzte Projekte.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Betrieb und Automatisierung der Azure-Infrastruktur, CI/CD-Pipelines, Monitoring, Logging und Kostenoptimierung für eine stabil skalierbare Plattform.</p>
+        </div>
+        <div class="card">
+          <h3>Mobile &amp; Desktop-Entwicklung</h3>
+          <p>Weiterentwicklung der iOS-, Android- und Desktop-Clients, zum Beispiel mit Offline-Fähigkeit für Stadionbereiche mit schwacher Netzabdeckung.</p>
+        </div>
+        <div class="card">
+          <h3>Integrationen &amp; Schnittstellen</h3>
+          <p>Anbindung an Ticketing, Zutrittskontrolle, Stadiontechnik, DFL-Systeme und Vereins-IT über robuste APIs und offene Standards.</p>
+        </div>
+        <div class="card">
+          <h3>Security &amp; Compliance</h3>
+          <p>Sicherheitsaudits, Penetrationstests, DSGVO-konforme Datenverarbeitung und ein tragfähiges Rollen- und Berechtigungskonzept.</p>
+        </div>
+        <div class="card">
+          <h3>Daten &amp; KI</h3>
+          <p>Auswertung von Spieltags- und Incident-Daten, Kennzahlen für Einsatzplanung und Qualitätssicherung sowie KI-gestützte Assistenzfunktionen.</p>
+        </div>
+        <div class="card">
+          <h3>UX &amp; UI</h3>
+          <p>Vereinfachung komplexer Abläufe für unterschiedliche Nutzergruppen – von der Geschäftsführung bis zum Ordnungsdienst.</p>
+        </div>
+        <div class="card">
+          <h3>Qualitätssicherung</h3>
+          <p>Automatisierte Tests, Testmanagement und Release-Qualität für mobile Apps und Desktop-Clients.</p>
+        </div>
+        <div class="card">
+          <h3>IT-Strategie &amp; Skalierung</h3>
+          <p>Architektur-Reviews, Technologieauswahl und Skalierung der Lösung auf weitere Veranstalter, Ligen und Eventformate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="kontakt">
+      <h2 id="kontakt">Unternehmensdaten &amp; Kontakt</h2>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Anschrift</h3>
+          <address>
+            ORGArena GmbH<br>
+            Lindberghring 1<br>
+            D-33142 Büren<br>
+            Deutschland
+          </address>
+        </div>
+
+        <div class="panel">
+          <h3>Kontakt</h3>
+          <ul class="contact-list">
+            <li>Telefon: <a href="tel:+491713179219">+49&nbsp;171&nbsp;3179&nbsp;219</a></li>
+            <li>E-Mail: <a href="mailto:info@orgarena.de">info@orgarena.de</a></li>
+            <li>Web: <a href="https://orgarena.de">orgarena.de</a></li>
+            <li>Erreichbarkeit: Montag–Freitag, 9:00–16:00 Uhr</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Geschäftsführung</h3>
+          <p>Thilo Böhm<br>Michael von Detten</p>
+        </div>
+
+        <div class="panel">
+          <h3>Register &amp; Steuern</h3>
+          <ul class="contact-list">
+            <li>Registergericht: Paderborn</li>
+            <li>Registernummer: HRB 8056</li>
+            <li>USt-IdNr.: DE249210667</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="note">
+        Diese Seite ist eine inoffizielle Zusammenfassung. Sie basiert auf öffentlich zugänglichen
+        Inhalten von orgarena.de sowie dem GitHub-Repository
+        <a href="https://github.com/orgarena/orgarena.github.io">orgarena/orgarena.github.io</a>
+        (Website-Stand 2020). Angaben ohne Gewähr – aktuelle Informationen bitte direkt bei
+        ORGArena prüfen.
+      </p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Software Pioniere – Gemeinsam digitale Zukunft gestalten.</p>
+    <p>&copy; 2026 – Übersicht erstellt für die Software Pioniere.</p>
+    <p>Inoffizielle Zusammenfassung, keine offizielle Website der ORGArena GmbH.</p>
   </footer>
 </body>
 </html>
