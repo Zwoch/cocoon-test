@@ -47,6 +47,11 @@ const server = http.createServer((req, res) => {
     return send(res, 403, 'Forbidden', { 'Content-Type': 'text/plain; charset=utf-8' });
   }
 
+  const relativePath = path.relative(ROOT, filePath);
+  if (relativePath.split(path.sep).some((segment) => segment.startsWith('.'))) {
+    return send(res, 403, 'Forbidden', { 'Content-Type': 'text/plain; charset=utf-8' });
+  }
+
   fs.readFile(filePath, (err, data) => {
     if (err) {
       return send(res, 404, 'Not Found', { 'Content-Type': 'text/plain; charset=utf-8' });
